@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there 👋  
 
-<!--
-**Ddery-GH/Ddery-GH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Davide D'Ambrosio**, an Italian who's just starting out in the world of programming.  
+What began as simple curiosity has turned into something I really enjoy, trying things out, breaking stuff, and learning how to fix it again.  
 
-Here are some ideas to get you started:
+💻 Lately, I've been getting into **front-end development** (HTML, CSS, a bit of JavaScript) and experimenting with **Python** when I can.  
+🧩 I’ve also had some small experiences as a **beta tester** and worked on minor requests in **Jira**, which helped me understand how real projects move forward.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 Right now, I’m focusing on building small projects to practice and grow my skills.  
+
+🌱 Still figuring out which path I’ll take, but I’m having fun learning along the way.  
+💡 My goal is to **keep improving** and maybe build something useful someday.  
+
+🏋️‍♂️ Outside of coding, I enjoy **MMA, boxing, the gym, and swimming**.  
+🌍 I also have a strong interest in **languages**, I **speak English well** and I’m currently learning **French**.  
+
+> “I don’t know everything, but I love learning something new every day.”
+
+📫 Feel free to reach out or connect with me here on GitHub!
